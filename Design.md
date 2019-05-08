@@ -18,6 +18,8 @@ The domain model is split into three bounded contexts: Supplier, Shipment, and P
 TODO
 
 # Deployment Architecture
+TODO: Update this section with Clean Architecture changes
+
 The components of the solution are deployed in a typical three-tier architecture, which include the client website, web server, and database.
 
 ![](https://github.com/kierendixon/purchase-order-tracker-aspnetcore_angular/blob/master/docs/Design/Architecture%20View%20-%20Three%20Tiers.png)
